@@ -1,0 +1,212 @@
+/**
+ * SeniorWell - Health & Wellness for Seniors
+ * Login Styles
+ */
+
+/* Demo credentials box */
+.demo-credentials {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #f5f7fa;
+  border-radius: 5px;
+  border-left: 4px solid #2196F3;
+  transition: all 0.3s ease;
+}
+
+.demo-credentials:hover {
+  box-shadow: 0 2px 10px rgba(33, 150, 243, 0.2);
+  transform: translateY(-2px);
+}
+
+.demo-credentials p {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}
+
+.demo-credentials strong {
+  color: #2196F3;
+}
+
+/* Enhanced input fields */
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-with-icon input {
+  width: 100%;
+  padding-left: 40px;
+  height: 44px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.input-with-icon input:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 2px rgba(44, 107, 175, 0.2);
+}
+
+.input-icon {
+  position: absolute;
+  left: 12px;
+  color: #9b9b9b;
+  font-size: 16px;
+}
+
+/* Password visibility toggle */
+.password-container {
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #9b9b9b;
+  padding: 5px;
+  font-size: 16px;
+  outline: none;
+}
+
+.password-toggle:hover {
+  color: var(--primary-blue);
+}
+
+/* Remember me checkbox */
+.remember-me {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.checkbox-container {
+  display: flex;
+  align-items: center;
+}
+
+.checkbox-container input[type="checkbox"] {
+  margin-right: 8px;
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary-blue);
+}
+
+.checkbox-container label {
+  font-size: 0.9rem;
+  color: var(--dark-gray);
+  cursor: pointer;
+}
+
+/* Login errors and messages */
+.login-error {
+  color: #F44336;
+  background-color: rgba(244, 67, 54, 0.1);
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  border-left: 3px solid #F44336;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+}
+
+.login-error::before {
+  content: '\f071';
+  font-family: 'Font Awesome\\ 5 Free';
+  font-weight: 900;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+.login-message {
+  color: #4CAF50;
+  background-color: rgba(76, 175, 80, 0.1);
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  border-left: 3px solid #4CAF50;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+}
+
+.login-message::before {
+  content: '\f058';
+  font-family: 'Font Awesome\\ 5 Free';
+  font-weight: 900;
+  margin-right: 10px;
+  font-size: 16px;
+}
+
+/* Enhanced buttons */
+.btn-block {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Login animation */
+@keyframes loginSuccess {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.login-success {
+  animation: loginSuccess 0.5s ease;
+}
+
+/* Style adjustments for account link */
+#account-link {
+  position: relative;
+}
+
+#account-link.authenticated::after {
+  content: '';
+  display: block;
+  width: 8px;
+  height: 8px;
+  background-color: #4CAF50;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  right: -10px;
+}
+
+/* Loading indicator for login button */
+.login-loading {
+  position: relative;
+  pointer-events: none;
+}
+
+.login-loading::after {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  top: 50%;
+  left: 50%;
+  margin-top: -10px;
+  margin-left: -10px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
